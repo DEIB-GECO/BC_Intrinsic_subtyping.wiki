@@ -10,12 +10,12 @@ Four REST web services are in charge of providing the intrinsic subtype of a bre
 ### Required genes of interest and normalization procedures 
 Two are the available signature/gene sets of interest: limma50 and limma50_BWE. This latter one is a subset of the former one, so genes highlighted in pink in the following picture belong also to limma50_BWE. Notice that each sample under exam must include among its gene expression data at least the genes of the signature of interest, indicated with the expected gene name, in case of aliases.
 
-![PROVA](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.ideefesta.it%2Fassets%2Fimages%2Ftest%2Ftest-intelligenza-sociale.jpg&imgrefurl=https%3A%2F%2Fwww.ideefesta.it%2Ftest%2Ftest-intelligenza-sociale.html&docid=n5kl-Grel69GEM&tbnid=r-Gnq1QiqZn08M%3A&vet=10ahUKEwjPxZSggtXkAhXfD2MBHYbjBJoQMwhOKAUwBQ..i&w=430&h=323&bih=722&biw=1536&q=TEST&ved=0ahUKEwjPxZSggtXkAhXfD2MBHYbjBJoQMwhOKAUwBQ&iact=mrc&uact=8)
+[Signatures](https://drive.google.com/open?id=1Apjc6q3I3ieT-Ukk1rwtFjtWq3GaYN7q)
 
 Moreover, two services are supplied for each gene signature: one is intended for RSEM RNA-seq profiles (https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-12-323) and the other one for FPKM RNA-seq profiles (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3146043/). In both cases, the user must pass the gene expression values of each sample under exam, pre-processed according to the required normalization procedure (RSEM or FPKM).
 
 
-
+### R-code
 A single function, _mlrBCsubFun_, must be called to perform BC _intrinsic_ subtyping according to user proper choices. The function indeed requires as parameter the path of a csv dataset, including at least one sample and having the samples in each row and all the profiled genes or other data on the columns (the columns must include at least the genes of the signature of interest). Additionally, the user must provide choices concerning the sample/s to be processed, their normalization (RSEM or FPKM) and the gene signature to be used (limma50 or limma50_BWE). Eventually, the code processes one or all the samples based on the parameters set by the user, and provides as outcome the _intrisic_ subtype or an ordered list of _intrisic_ subtypes associated with the sample/s under examination. Here below the signature of the mlrBCsubFun function is reported together with a brief explanation of the needed parameters.
 
 **_mlrBCsubFun_(path_parameter, chosen_sample_parameter, normalization_parameter, bwe_parameter)**
