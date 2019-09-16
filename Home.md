@@ -10,6 +10,6 @@ Four REST web services are in charge of providing the intrinsic subtype of a bre
 ### Required genes of interest and normalization procedures 
 Two are the available signature/gene sets of interest: limma50 and limma50_BWE. This latter one is a subset of the former one, so genes highlighted in pink in the following picture belong also to limma50_BWE. Notice that each sample under exam must include among its gene expression data at least the genes of the signature of interest, indicated with the expected gene name, in case of aliases.
 
-![Genes in limma50 and limma50_BWE](https://drive.google.com/open?id=1Pe_xfYpo1W_bw5JSsTpdWr2JTb5RXjgm)
+[[https://github.com/DEIB-GECO/mLR_BC_Intrinsic_subtyping/blob/master/limma50%26limma50_BWE.jpeg]]
 
 Moreover, two services are supplied for each gene signature: one is intended for RSEM RNA-seq profiles (https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-12-323) and the other one for FPKM RNA-seq profiles (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3146043/). In both cases, the user must pass the gene expression values of each sample under exam, pre-processed according to the required normalization procedure (RSEM or FPKM). See [How-to](https://github.com/DEIB-GECO/mLR_BC_Intrinsic_subtyping/wiki/How-to) for further details.
