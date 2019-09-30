@@ -1,4 +1,4 @@
-# Welcome to the **mLR_BC_Intrinsic_subtyping** wiki!
+# Welcome to the **BC_Intrinsic_subtyping** wiki!
 
 The R-code we provide allows to use our regularized multiclass Logistic Regression models, previously trained for the _Intrinsic_ subtyping of breast cancer (BC) samples, i.e. to assign a BC sample to one of the five prognosis-related breast cancer _intrinsic_ subtypes (_Luminal A, Luminal B, Basal, Her2-enriched, or Normal-like_).
 
